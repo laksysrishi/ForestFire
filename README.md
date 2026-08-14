@@ -1,9 +1,5 @@
 # Forest Fire Prediction in Uttarakhand Using LSTM
 
-## One-line Description
-
-**Predicting forest-fire probability in Uttarakhand using an LSTM model trained on temporal weather, terrain, land-cover, and VIIRS fire data.**
-
 ## Overview
 
 This project develops a **Long Short-Term Memory (LSTM)** deep-learning model to predict the probability of forest-fire occurrence in Uttarakhand using temporal environmental information.
